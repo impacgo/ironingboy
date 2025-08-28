@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/ironingboy/static/css/main.fbd42b9b.css",
+    "main.js": "/ironingboy/static/js/main.0ddc1aa6.js",
+    "static/js/453.1821940b.chunk.js": "/ironingboy/static/js/453.1821940b.chunk.js",
+    "static/media/img3.jpg": "/ironingboy/static/media/img3.cdaf5888a2cd146853f7.jpg",
+    "static/media/img2.jpg": "/ironingboy/static/media/img2.91d687f7a024c908df92.jpg",
+    "static/media/Bg1.jpg": "/ironingboy/static/media/Bg1.8eca9e10b2ca6e1109ba.jpg",
+    "static/media/logo1.svg": "/ironingboy/static/media/logo1.6f13509c9d4ad11cb523c6d1a6db8148.svg",
+    "index.html": "/ironingboy/index.html",
+    "main.fbd42b9b.css.map": "/ironingboy/static/css/main.fbd42b9b.css.map",
+    "main.0ddc1aa6.js.map": "/ironingboy/static/js/main.0ddc1aa6.js.map",
+    "453.1821940b.chunk.js.map": "/ironingboy/static/js/453.1821940b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fbd42b9b.css",
+    "static/js/main.0ddc1aa6.js"
+  ]
+}
